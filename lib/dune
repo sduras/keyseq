@@ -1,0 +1,10 @@
+(library
+ (name keyseq)
+ (public_name keyseq)
+ (modules keyseq))
+
+(library
+ (name keyseq_terminal)
+ (public_name keyseq.terminal)
+ (libraries unix keyseq)
+ (modules keyseq_terminal))
